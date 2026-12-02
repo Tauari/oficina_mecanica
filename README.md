@@ -2,6 +2,9 @@
 
 Projeto 2 de Estrutura de Dados da FATEC Rio Claro. O programa acompanha um carro desde que ele chega na oficina até o cliente pagar a ordem de serviço (OS): espera pelo box, diagnóstico, troca de peças, remontagem e pagamento.
 
+## Link video
+https://youtu.be/U9mbYwRiTeA
+
 ## Rodando
 
 Só precisa do Python 3.
